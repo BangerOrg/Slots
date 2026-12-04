@@ -10,11 +10,13 @@ public static class Enums
     {
         maxHP,
         currentHP,
+        damage,
         initiative,
         defense,
         critChance,
         critDamage,
-        lifesteal
+
+        lifesteal,
 
     }
 }
